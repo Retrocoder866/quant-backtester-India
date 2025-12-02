@@ -16,31 +16,23 @@ plots equity curves and strategy performance
 
 Features
 
-✔ Multi-stock backtesting
-✔ Automatic data download
-✔ SMA trend-following strategy
-✔ Portfolio equity curve
-✔ Individual stock metrics
-✔ CSV + Excel report generation
-✔ Charts using matplotlib
+Multi-stock backtesting
+Automatic data download
+SMA trend-following strategy
+Portfolio equity curve
+Individual stock metrics
+CSV + Excel report generation
+Charts using matplotlib
 
-Project Structure
-├── baby_quant.py # Main backtest script
-├── portfolio_equity.csv # Portfolio equity values
-├── strategy_signals.csv # Buy/sell signals
-├── RELIANCE.NS_results.csv # Stock-specific results
-├── TCS.NS_results.csv
-├── HDFCBANK.NS_results.csv
-├── Quant_Report.xlsx # Full Excel report with metrics
-└── README.md
 
-🔧 Requirements
+ Requirements
 
 Install dependencies:
 
 pip install pandas numpy matplotlib yfinance openpyxl
 
-▶️ How to Run
+How to Run:
+
 python baby_quant.py
 
 The script will:
@@ -83,6 +75,7 @@ Total return
 
 Win rate
 
-📬 Contact
+Contact:
 
 Made by Ranveer Sinha
+
